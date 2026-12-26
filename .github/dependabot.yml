@@ -1,9 +1,10 @@
 version: 2
 updates:
-  - package-ecosystem: pip
+  # uv.lock is what shop owners run, so that is what gets updated.
+  - package-ecosystem: uv
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     groups:
       python:
         patterns: ["*"]
