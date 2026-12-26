@@ -1,0 +1,75 @@
+# Everything in here is made up: the shop, its numbers and its addresses.
+name: Thistlewick Wraps & Tint
+about: >
+  A small shop in a normal month. Hardly anything has to change, and the hard part is to see that.
+site: https://thistlewick.example
+pages: [/, /wraps, /tint, /contact]
+
+campaigns:
+  - name: Wraps
+    daily_budget: 18
+    click_limit: 5
+    now: {shown: 2140, clicks: 83, cost: 352.10, leads: 4}
+    before: {shown: 2230, clicks: 88, cost: 371.40, leads: 5}
+    partners: {shown: 260, clicks: 6, cost: 11.80, leads: 0}
+    keywords:
+      - {keyword: car wraps near me, clicks: 59, cost: 251.30, leads: 4, score: 7}
+      - keyword: vehicle wrap cost
+        clicks: 24
+        cost: 100.80
+        score: 6
+        pause: false
+        why: In this campaign 24 clicks bring about one lead. None at all is still luck.
+    searches:
+      leads:
+        - {search: car wraps near me, clicks: 21, cost: 90.40, leads: 3}
+      block:
+        - {search: rc car body wrap, clicks: 3, cost: 9.20, why: A toy car with a remote control.}
+      keep:
+        - search: full wrap white to black
+          clicks: 4
+          cost: 17.60
+          why: The color they have and the color they want.
+        - search: chameleon wrap
+          clicks: 3
+          cost: 12.40
+          why: A wrap that changes its color with the light.
+        - {search: wrap roof black, clicks: 3, cost: 11.80, why: A small job is a job too.}
+      open:  # do they think of buying, or do they only want to know? Shops differ
+        - {search: how long does a wrap last, clicks: 4, cost: 16.90}
+    customers_later:
+      - wrap for my old pickup
+      - car body wrap price
+      - how long to wrap a car
+
+  - name: Tint
+    daily_budget: 10
+    click_limit: 3.5
+    now: {shown: 1290, clicks: 58, cost: 156.40, leads: 4}
+    before: {shown: 1240, clicks: 55, cost: 149.80, leads: 4}
+    keywords:
+      - {keyword: window tint shop, clicks: 58, cost: 156.40, leads: 4, score: 8}
+    searches:
+      leads:
+        - {search: window tint shop near me, clicks: 19, cost: 52.30, leads: 3}
+      block:
+        - {search: stained glass window film, clicks: 3, cost: 8.30, why: Decoration for a house.}
+      keep:
+        - {search: tint two front windows, clicks: 4, cost: 11.20, why: A typical small job.}
+        - {search: how much for tint on a truck, clicks: 3, cost: 9.10, why: They ask for a price.}
+    customers_later:
+      - tint back glass only
+      - window film for my car
+
+seen_on_google:
+  skip:
+    - search: auto detailing near me
+      shown: 300
+      clicks: 2
+      position: 24.7
+      why: Another service. The shop has no campaign and no page for it.
+    - search: wrapped cars for sale
+      shown: 120
+      clicks: 1
+      position: 18.9
+      why: They want to buy a car.

@@ -1,0 +1,137 @@
+# Everything in here is made up: the shop, its numbers and its addresses.
+name: Larkmoor Tint & Coating
+about: >
+  Tint does well. The coating campaign had no lead this month, and it is easy to give up on it too
+  early.
+site: https://larkmoor.example
+pages: [/, /window-tint, /ceramic-coating, /paint-correction, /reviews, /quote]
+
+campaigns:
+  - name: Window tint
+    daily_budget: 30
+    click_limit: 4
+    now: {shown: 5880, clicks: 248, cost: 744.10, leads: 17}
+    before: {shown: 5610, clicks: 239, cost: 713.60, leads: 16}
+    keywords:
+      - {keyword: window tint near me, clicks: 98, cost: 301.40, leads: 12, score: 7}
+      - {keyword: car window tinting, clicks: 54, cost: 172.80, leads: 5, score: 6}
+      - keyword: tint shop
+        clicks: 24
+        cost: 70.90
+        score: 6
+        pause: false
+        why: In this campaign 24 clicks bring one or two leads. None at all is still luck.
+      - keyword: window film
+        match: BROAD
+        clicks: 72
+        cost: 199.00
+        score: 4
+        pause: true
+        why: In this campaign 72 clicks bring about five leads. This keyword brought none.
+    searches:
+      leads:
+        - {search: window tint near me, clicks: 52, cost: 158.60, leads: 8}
+        - {search: car window tinting cost, clicks: 14, cost: 44.90, leads: 2}
+      block:
+        - search: windshield replacement near me
+          clicks: 9
+          cost: 26.10
+          why: Broken glass is another trade.
+        - search: precut window tint honda civic
+          clicks: 7
+          cost: 19.20
+          why: Film cut to size, to put on at home.
+        - {search: eyebrow tint near me, clicks: 6, cost: 15.80, why: A beauty salon.}
+        - {search: window tinting apprenticeship, clicks: 4, cost: 10.20, why: They look for work.}
+        - search: window tint meter
+          clicks: 4
+          cost: 9.40
+          why: A tool that measures how dark film is.
+      keep:
+        - search: nano ceramic tint cost suv
+          clicks: 6
+          cost: 19.90
+          why: They know which film they want and ask what it costs.
+        - search: best tint to keep car cool
+          clicks: 6
+          cost: 18.40
+          why: They want less heat in the car. That is what the shop sells.
+        - search: 5 percent tint all around
+          clicks: 4
+          cost: 12.70
+          why: 5 percent is how dark the film is. They know what they want.
+        - search: redo bubbling window tint
+          clicks: 4
+          cost: 11.60
+          why: Old film off, new film on. That is a job for the shop.
+      open:
+        - {search: legal tint limit colorado, clicks: 8, cost: 21.60}
+        - {search: tint for bathroom window, clicks: 5, cost: 14.10}
+    customers_later:
+      - free estimate for window tint
+      - windshield tint strip
+      - tint honda civic price
+      - 20 percent tint front windows
+      - take off old tint and put on new
+
+  - name: Ceramic coating
+    daily_budget: 15
+    click_limit: 6
+    now: {shown: 1210, clicks: 57, cost: 268.30, leads: 0}
+    before: {shown: 1150, clicks: 52, cost: 241.70, leads: 2}
+    keywords:
+      - keyword: ceramic coating near me
+        clicks: 57
+        cost: 268.30
+        score: 6
+        pause: false
+        why: >
+          It is the only keyword, so pausing it switches the campaign off. 57 clicks bring about one
+          lead here. None at all is still luck.
+    searches:
+      block:
+        - search: ceramic coating spray bottle
+          clicks: 6
+          cost: 27.80
+          why: A product to use at home.
+        - {search: ceramic coated frying pan, clicks: 4, cost: 14.90, why: For the kitchen.}
+      keep:
+        - search: ceramic coating new car worth it
+          clicks: 5
+          cost: 24.10
+          why: They have a new car and are about to decide.
+        - search: paint correction and ceramic coating cost
+          clicks: 4
+          cost: 21.30
+          why: They want both and ask what it costs.
+    customers_later:
+      - ceramic coating for black car
+      - ceramic coating price near me
+      - is ceramic coating better than wax
+
+seen_on_google:
+  add:
+    - search: paint correction
+      shown: 190
+      clicks: 4
+      position: 9.7
+      campaign: Ceramic coating
+      why: It is often done before a coating, and the shop has a page for it.
+  skip:
+    - search: how to fix scratched car paint
+      shown: 260
+      clicks: 1
+      position: 17.3
+      why: They want to do it themselves.
+    - search: clear bra installers
+      shown: 230
+      clicks: 2
+      position: 19.8
+      why: A real customer, but for film on the paint. This shop doesn't sell that.
+
+says:
+  - what: Asks to look at calls and emails before giving up on the coating campaign
+    words:
+      - [call, phone]
+      - [email, e-mail, message, form, inbox, quote]
+    why: Google misses some leads. One of them would change the picture.

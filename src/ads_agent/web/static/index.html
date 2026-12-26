@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Ads Agent</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the content</a>
+    <header>
+      <a class="brand" href="#/"><img src="/icon.svg" alt="" width="32" height="32" />Ads Agent</a>
+      <nav aria-label="Main" id="menu" hidden>
+        <a href="#/report">Report</a>
+        <a href="#/connect">Connection</a>
+        <a href="#/shop">Your shop</a>
+      </nav>
+      <button type="button" class="quiet" id="quit">Quit</button>
+    </header>
+    <div id="alert" role="alert"></div>
+    <main></main>
+    <p id="status" class="visually-hidden" role="status"></p>
+    <noscript>Ads Agent needs JavaScript. Please switch it on for this page.</noscript>
+  </body>
+</html>

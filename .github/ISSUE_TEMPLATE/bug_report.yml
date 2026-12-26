@@ -1,0 +1,33 @@
+name: Bug report
+description: Something didn't work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please don't paste tokens, API keys, customer ids or account data. Run ids and error messages are enough.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: ads-agent run --no-llm
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or error
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `ads-agent version` and `python --version`
+    validations:
+      required: true

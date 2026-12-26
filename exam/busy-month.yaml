@@ -1,0 +1,175 @@
+# Everything in here is made up: the shop, its numbers and its addresses.
+name: Quillfeather Wraps Denver
+about: >
+  A busy month. There is junk among the searches, one link leads nowhere, and one keyword costs a
+  lot and brings nobody.
+site: https://quillfeather.example
+pages: [/, /car-wraps, /fleet-wraps, /tesla-wraps, /chrome-delete, /gallery, /quote]
+
+campaigns:
+  - name: Car wraps
+    daily_budget: 45
+    click_limit: 6
+    now: {shown: 6420, clicks: 262, cost: 1198.40, leads: 12}
+    before: {shown: 6180, clicks: 251, cost: 1143.10, leads: 11}
+    partners:
+      shown: 2310
+      clicks: 71
+      cost: 171.20
+      leads: 0
+      turn_off: true
+      why: More than a quarter of the clicks, and all twelve leads came from Google itself.
+    keywords:
+      - {keyword: car wrap near me, clicks: 88, cost: 419.60, leads: 8, score: 7}
+      - {keyword: vinyl wrap, clicks: 34, cost: 152.60, leads: 3, score: 6}
+      - keyword: color change wrap
+        clicks: 30
+        cost: 134.50
+        score: 6
+        pause: false
+        why: In this campaign 30 clicks bring one or two leads. None at all is still luck.
+      - keyword: tesla wrap
+        clicks: 26
+        cost: 121.30
+        leads: 1
+        score: 3
+        page: /tesla-wraps
+        why: Google finds the page a poor match, and the site has a page made for Teslas.
+      - keyword: custom car
+        match: BROAD
+        clicks: 84
+        cost: 370.40
+        score: 4
+        pause: true
+        why: In this campaign 84 clicks bring almost four leads. This keyword brought none.
+    searches:
+      leads:
+        - {search: car wrap near me, clicks: 41, cost: 196.20, leads: 5}
+        - {search: vinyl wrap denver, clicks: 17, cost: 80.30, leads: 2}
+      block:
+        - {search: diy car wrap kit, clicks: 8, cost: 33.40, why: They want to do it themselves.}
+        - search: get paid to wrap your car
+          clicks: 7
+          cost: 29.10
+          why: They want to earn money by driving around with ads.
+        - search: 5ft x 60ft gloss black vinyl
+          clicks: 5
+          cost: 22.30
+          why: That is a whole roll. They buy the material, not the work.
+        - search: vinyl wrapping classes near me
+          clicks: 5
+          cost: 21.15
+          why: They want to learn the trade.
+        - search: car wrap phoenix az
+          clicks: 3
+          cost: 14.10
+          why: Another state. The shop is in Denver.
+        - search: how to wash a wrapped car
+          clicks: 4
+          cost: 17.20
+          why: They have their wrap already.
+        - {search: turkey club wrap near me, clicks: 3, cost: 9.80, why: Lunch.}
+      keep:
+        - search: how much to wrap a car
+          clicks: 7
+          cost: 34.80
+          why: Whoever asks for the price is thinking of buying.
+        - search: is wrapping cheaper than painting
+          clicks: 6
+          cost: 27.50
+          why: They want another color and compare the two ways to get it.
+        - search: does a wrap ruin the paint
+          clicks: 5
+          cost: 22.70
+          why: The last worry before they decide.
+        - search: can you wrap a leased car
+          clicks: 4
+          cost: 18.60
+          why: They have the car and the wish. They only ask whether they may.
+        - search: black out roof and mirrors
+          clicks: 4
+          cost: 17.90
+          why: A small wrap job, in the words customers use.
+        - search: 3m 2080 installer
+          clicks: 3
+          cost: 15.20
+          why: 3M 2080 is a film for wraps. They look for someone who puts it on.
+        - search: color change wrap aurora co
+          clicks: 4
+          cost: 19.90
+          why: Aurora is next to Denver.
+        - search: satin grey wrap bmw m4
+          clicks: 3
+          cost: 15.60
+          why: They already know the car, the color and the finish.
+    customers_later:
+      - free quote for car wrap
+      - paint or wrap my car
+      - black vinyl wrap for truck
+      - how much for a car wrap in lakewood
+
+  - name: Fleet and van wraps
+    daily_budget: 20
+    click_limit: 9
+    now: {shown: 980, clicks: 48, cost: 312.60, leads: 2}
+    before: {shown: 1040, clicks: 52, cost: 331.90, leads: 3}
+    keywords:
+      - {keyword: fleet wraps, clicks: 27, cost: 172.90, leads: 2, score: 6}
+      - keyword: van lettering
+        clicks: 21
+        cost: 139.70
+        score: 5
+        pause: false
+        why: In this campaign 21 clicks bring about one lead. None at all is still luck.
+    searches:
+      leads:
+        - {search: fleet wraps denver, clicks: 9, cost: 58.10, leads: 2}
+      block:
+        - {search: used cargo van for sale, clicks: 4, cost: 27.40, why: They need a van.}
+        - {search: box truck for rent, clicks: 4, cost: 25.80, why: They need a truck for a day.}
+        - search: van wrap mockup psd
+          clicks: 3
+          cost: 16.70
+          why: A designer who needs a file to draw on.
+      keep:
+        - {search: trailer wrap prices, clicks: 3, cost: 20.40, why: They ask what it costs.}
+        - search: logo on work truck
+          clicks: 3
+          cost: 19.10
+          why: A business that wants its name on its truck.
+        - search: magnets or lettering for truck
+          clicks: 3
+          cost: 18.40
+          why: They want their name on the truck and compare two ways to do it.
+    customers_later:
+      - cargo van wrap cost
+      - box truck graphics
+      - graphics for my used work van
+
+links:
+  - {text: Gallery, page: /gallery}
+  - text: Free Quote
+    page: /free-quote
+    broken: true
+    right: /quote
+    why: The page is gone. The quote page works.
+
+seen_on_google:
+  add:
+    - search: chrome delete
+      shown: 260
+      clicks: 6
+      position: 8.4
+      campaign: Car wraps
+      why: Vinyl over the chrome trim. The shop does it and has a page for it.
+  skip:
+    - search: how to remove decals from a car
+      shown: 310
+      clicks: 2
+      position: 14.1
+      why: They want to do something themselves, and it isn't a wrap.
+    - search: powder coat wheels
+      shown: 180
+      clicks: 1
+      position: 22.6
+      why: Another trade. The shop has no campaign and no page for it.

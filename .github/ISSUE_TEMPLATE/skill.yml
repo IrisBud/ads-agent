@@ -1,0 +1,34 @@
+name: Share what you learned
+description: Something about running ads that other shops should know. No programming needed
+labels: [skill]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Everybody can read this, so please leave out names, phone numbers, account numbers and your own prices and budgets.
+  - type: input
+    id: trade
+    attributes:
+      label: What does your shop do?
+      placeholder: Window tint
+    validations:
+      required: true
+  - type: textarea
+    id: lesson
+    attributes:
+      label: What did you learn?
+      description: What to do or not to do, and why.
+      placeholder: Leave an ad alone for two weeks after a change. Before that, a few leads more or less are luck.
+    validations:
+      required: true
+  - type: textarea
+    id: based-on
+    attributes:
+      label: How do you know?
+      description: For example, how long you have been running the ads, and how often you saw it.
+    validations:
+      required: true
+  - type: textarea
+    id: except
+    attributes:
+      label: When doesn't it hold?

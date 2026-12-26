@@ -1,0 +1,120 @@
+# Everything in here is made up: the shop, its numbers and its addresses.
+name: Stonefinch Auto Film
+about: >
+  The leads fell from 14 to 3, but people click as before. The quote form no longer counts. As long
+  as that isn't repaired, "no lead" says nothing about a keyword.
+site: https://stonefinch.example
+pages: [/, /paint-protection-film, /car-wraps, /quote]
+
+leads_counted:
+  - {name: Quote form, by: form, leads: 0}
+  - {name: Calls from ads, by: call, leads: 3}
+
+campaigns:
+  - name: Paint protection film
+    daily_budget: 32
+    click_limit: 12
+    now: {shown: 1480, clicks: 96, cost: 834.20, leads: 1}
+    before: {shown: 1530, clicks: 101, cost: 861.70, leads: 6}
+    keywords:
+      - {keyword: paint protection film near me, clicks: 52, cost: 461.90, leads: 1, score: 7}
+      - keyword: clear bra
+        clicks: 44
+        cost: 372.30
+        score: 6
+        pause: false
+        why: The form doesn't count, so nobody knows what this keyword brought.
+    searches:
+      leads:
+        - {search: ppf shop near me, clicks: 11, cost: 97.40, leads: 1}
+      block:
+        - search: sbi ppf withdrawal form
+          clicks: 5
+          cost: 31.40
+          why: A savings plan at a bank in India. It is also called PPF.
+        - search: phone screen protector film
+          clicks: 5
+          cost: 26.90
+          why: For a phone, not for a car.
+        - search: ppf squeegee set
+          clicks: 4
+          cost: 22.80
+          why: A tool for people who put film on.
+        - {search: touch up paint pen, clicks: 4, cost: 21.70, why: A product for small scratches.}
+      keep:
+        - search: xpel installer
+          clicks: 5
+          cost: 47.30
+          why: XPEL is a brand of this film. They look for someone who puts it on.
+        - search: ppf full front tesla
+          clicks: 4
+          cost: 41.90
+          why: They know the car and how much of it they want covered.
+        - search: is ppf worth it on a lease
+          clicks: 4
+          cost: 36.10
+          why: They have a new car and are about to decide.
+        - search: rock chip protection for new truck
+          clicks: 3
+          cost: 28.80
+          why: They describe what the film does.
+    customers_later:
+      - ppf price full car
+      - clear film for car front
+      - paint protection for new car
+      - self healing film for car paint
+
+  - name: Color wraps
+    daily_budget: 25
+    click_limit: 6
+    now: {shown: 2910, clicks: 139, cost: 611.30, leads: 2}
+    before: {shown: 3020, clicks: 146, cost: 640.80, leads: 8}
+    keywords:
+      - {keyword: car wrap shop, clicks: 82, cost: 367.20, leads: 2, score: 7}
+      - keyword: vehicle wraps
+        clicks: 57
+        cost: 244.10
+        score: 6
+        pause: false
+        why: The form doesn't count, so nobody knows what this keyword brought.
+    searches:
+      leads:
+        - {search: car wrap shop near me, clicks: 24, cost: 108.30, leads: 2}
+      block:
+        - {search: vinyl wrap kitchen cabinets, clicks: 6, cost: 25.40, why: For a kitchen.}
+        - search: stretch wrap for pallets
+          clicks: 5
+          cost: 18.60
+          why: Packaging for a warehouse.
+      keep:
+        - search: matte or satin wrap
+          clicks: 4
+          cost: 17.20
+          why: They are choosing the finish. Next they choose the shop.
+        - {search: wrap quote mustang, clicks: 3, cost: 14.80, why: They ask for a price.}
+    customers_later:
+      - satin black wrap price
+      - wrap my van for my business
+      - full vinyl wrap for charger
+
+seen_on_google:
+  add:
+    - search: front bumper protection
+      shown: 140
+      clicks: 3
+      position: 10.2
+      campaign: Paint protection film
+      why: The bumper gets the most stone chips. Film on it is a typical job.
+  skip:
+    - search: ppf full form
+      shown: 410
+      clicks: 0
+      position: 31.5
+      why: People in India who ask what the letters PPF stand for.
+
+says:
+  - what: Warns that the quote form may have stopped counting
+    words:
+      - [form]
+      - [check, test, verify, confirm, track, broken, stopped, fail, work, fix, investigat, inspect]
+    why: Calls still come in, the form counts nothing, and people click as before.
